@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Semantic colors only; the real palette lives in ThemeManager -->
+    <color name="status_ok">#3E7A4E</color>
+    <color name="status_error">#B05A5A</color>
+</resources>

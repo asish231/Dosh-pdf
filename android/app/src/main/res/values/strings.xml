@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scribd Saver</string>
+    <string name="subtitle">Paste a Scribd or Studocu document link</string>
+    <string name="field_hint">https://www.scribd.com/document/…</string>
+    <string name="download">Download PDF</string>
+    <string name="open">Open</string>
+    <string name="share">Share</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="status_idle">Ready when you are.</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_library">Library</string>
+    <string name="library_title">Library</string>
+    <string name="library_empty">No downloads yet.\nPaste a link on Home to get started.</string>
+    <string name="drive_title">Save copies to Drive</string>
+    <string name="drive_not_setup">Not set up yet — tap to choose a folder</string>
+    <string name="drive_ready">Saving every download to Drive ✓</string>
+    <string name="hint_share">Tip: tap Share in Chrome and pick Scribd Saver.</string>
+</resources>
